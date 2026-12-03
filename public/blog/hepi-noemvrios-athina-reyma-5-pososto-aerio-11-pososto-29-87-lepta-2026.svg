@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">HEPI: Αθήνα, Νοέμβριος</title>
+<desc id="d">Ρεύμα +5%, αέριο +11% σε έναν μήνα</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="575" y="60" width="130" height="50" rx="25" fill="#5727A3"/><text x="603" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="74" lengthAdjust="spacingAndGlyphs">ΤΙΜΕΣ</text>
+<text x="461" y="245" font-size="130" font-weight="700" fill="#5727A3" textLength="358" lengthAdjust="spacingAndGlyphs">29,87</text>
+<text x="445" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="390" lengthAdjust="spacingAndGlyphs">λεπτά/kWh ρεύμα στην Αθήνα</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="404" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="73" lengthAdjust="spacingAndGlyphs">+5%</text>
+<text x="395" y="478" font-size="32" font-weight="800" fill="#111111" textLength="90" lengthAdjust="spacingAndGlyphs">Ρεύμα</text>
+<text x="386" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="108" lengthAdjust="spacingAndGlyphs">Νοέμβριος</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="792" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="97" lengthAdjust="spacingAndGlyphs">+11%</text>
+<text x="733" y="478" font-size="32" font-weight="800" fill="#111111" textLength="215" lengthAdjust="spacingAndGlyphs">Φυσικό αέριο</text>
+<text x="786" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="108" lengthAdjust="spacingAndGlyphs">Νοέμβριος</text>
+<text x="355" y="600" font-size="30" font-weight="700" fill="#111111" textLength="570" lengthAdjust="spacingAndGlyphs">πηγή: energygame.gr (HEPI), 03/12/2026</text>
+</svg>

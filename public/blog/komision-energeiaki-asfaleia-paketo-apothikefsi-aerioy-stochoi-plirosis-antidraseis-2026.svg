@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Κομισιόν: ενεργειακή ασφάλεια</title>
+<desc id="d">Πρόταση που πηγαίνει σε Κοινοβούλιο και Συμβούλιο</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="598" y="60" width="85" height="50" rx="25" fill="#5727A3"/><text x="626" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="29" lengthAdjust="spacingAndGlyphs">ΕΕ</text>
+<text x="354" y="245" font-size="130" font-weight="700" fill="#5727A3" textLength="572" lengthAdjust="spacingAndGlyphs">7 άξονες</text>
+<text x="453" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="375" lengthAdjust="spacingAndGlyphs">της πρότασης της Κομισιόν</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="380" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="121" lengthAdjust="spacingAndGlyphs">Αέριο</text>
+<text x="270" y="478" font-size="32" font-weight="800" fill="#111111" textLength="340" lengthAdjust="spacingAndGlyphs">Τέλος στόχων πλήρωσης</text>
+<text x="398" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="84" lengthAdjust="spacingAndGlyphs">πρόταση</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="719" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="242" lengthAdjust="spacingAndGlyphs">Νοικοκυριά</text>
+<text x="724" y="478" font-size="32" font-weight="800" fill="#111111" textLength="233" lengthAdjust="spacingAndGlyphs">Προτεραιότητα</text>
+<text x="774" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="132" lengthAdjust="spacingAndGlyphs">σε διακοπές</text>
+<text x="408" y="600" font-size="30" font-weight="700" fill="#111111" textLength="465" lengthAdjust="spacingAndGlyphs">πηγή: energygame.gr, 03/12/2026</text>
+</svg>
