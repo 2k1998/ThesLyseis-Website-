@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">ETS: αδιέξοδο στις Βρυξέλλες</title>
+<desc id="d">Χωρίς συμφωνία στο Συμβούλιο Περιβάλλοντος</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="590" y="60" width="100" height="50" rx="25" fill="#5727A3"/><text x="618" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="44" lengthAdjust="spacingAndGlyphs">ΝΕΑ</text>
+<text x="209" y="245" font-size="112" font-weight="700" fill="#5727A3" textLength="862" lengthAdjust="spacingAndGlyphs">Χωρίς συμφωνία</text>
+<text x="348" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="585" lengthAdjust="spacingAndGlyphs">αναθεώρηση ETS1, στόχος έως Μάρτιο 2027</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="343" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="194" lengthAdjust="spacingAndGlyphs">75 εκατ.</text>
+<text x="288" y="478" font-size="32" font-weight="800" fill="#111111" textLength="305" lengthAdjust="spacingAndGlyphs">Δωρεάν δικαιώματα</text>
+<text x="314" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="252" lengthAdjust="spacingAndGlyphs">πρόταση της προεδρίας</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="792" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="97" lengthAdjust="spacingAndGlyphs">2040</text>
+<text x="688" y="478" font-size="32" font-weight="800" fill="#111111" textLength="305" lengthAdjust="spacingAndGlyphs">Εξαιρέσεις νησιών</text>
+<text x="714" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="252" lengthAdjust="spacingAndGlyphs">στο κείμενο προεδρίας</text>
+<text x="408" y="600" font-size="30" font-weight="700" fill="#111111" textLength="465" lengthAdjust="spacingAndGlyphs">πηγή: energygame.gr, 12/12/2026</text>
+</svg>
