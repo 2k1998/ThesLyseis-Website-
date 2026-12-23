@@ -3,7 +3,7 @@ title: "ΤτΕ: το αέριο επηρεάζει περισσότερο και
 date: 2026-12-22
 category: news
 excerpt: "Δύο αναλύσεις της Ενδιάμεσης Έκθεσης Νομισματικής Πολιτικής 2026 συγκρίνουν τις επιπτώσεις του αερίου και του πετρελαίου στον πληθωρισμό."
-cover: /blog/tte-fysiko-aerio-tropfima-plithorismos-1-pososto-0-8-24-mines-4-1-pososto-2026.svg
+cover: /blog/tte-fysiko-aerio-tropfima-plithorismos-1-pososto-0-8-24-mines-4-1-pososto-2026-2026.svg
 sourceName: "iEnergeia.gr"
 sourceUrl: "https://www.ienergeia.gr/symvatikes-piges/45205/tte-eos-dyo-xronia-oi-epiptoseis-ton-anatimiseon-tou-fysikoy-aeriou-sta-trofima"
 ---
