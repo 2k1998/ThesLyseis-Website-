@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Ρεβυθούσα: δυναμικότητα LNG 2027-2041</title>
+<desc id="d">Κλειδωμένο το 98% της δυναμικότητας LNG στη Ρεβυθούσα έως το 2041</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="575" y="60" width="130" height="50" rx="25" fill="#5727A3"/><text x="603" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="74" lengthAdjust="spacingAndGlyphs">ΑΕΡΙΟ</text>
+<text x="480" y="245" font-size="130" font-weight="700" fill="#5727A3" textLength="320" lengthAdjust="spacingAndGlyphs">98%</text>
+<text x="315" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="650" lengthAdjust="spacingAndGlyphs">δεσμευμένη δυναμικότητα LNG έως το 2041</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="345" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="190" lengthAdjust="spacingAndGlyphs">632 / 643</text>
+<text x="312" y="478" font-size="32" font-weight="800" fill="#111111" textLength="256" lengthAdjust="spacingAndGlyphs">Χρονοθυρίδες</text>
+<text x="320" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="240" lengthAdjust="spacingAndGlyphs">532,5 από 542 TWh</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="755" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="170" lengthAdjust="spacingAndGlyphs">11 slots</text>
+<text x="712" y="478" font-size="32" font-weight="800" fill="#111111" textLength="256" lengthAdjust="spacingAndGlyphs">Διαθέσιμες θέσεις</text>
+<text x="735" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="210" lengthAdjust="spacingAndGlyphs">συνολικά 9,5 TWh</text>
+<text x="370" y="600" font-size="30" font-weight="700" fill="#111111" textLength="540" lengthAdjust="spacingAndGlyphs">πηγή: worldenergynews.gr, 22/12/2026</text>
+</svg>
