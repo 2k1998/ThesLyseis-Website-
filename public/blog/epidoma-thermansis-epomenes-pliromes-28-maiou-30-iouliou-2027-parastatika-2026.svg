@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Επίδομα θέρμανσης: επόμενες πληρωμές 2027</title>
+<desc id="d">Κύρια δόση έως 28 Μαΐου και συμπληρωματική έως 30 Ιουλίου 2027</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="550" y="60" width="180" height="50" rx="25" fill="#5727A3"/><text x="580" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="120" lengthAdjust="spacingAndGlyphs">ΘΕΡΜΑΝΣΗ</text>
+<text x="330" y="245" font-size="126" font-weight="700" fill="#5727A3" textLength="620" lengthAdjust="spacingAndGlyphs">28 Μαΐου</text>
+<text x="305" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="670" lengthAdjust="spacingAndGlyphs">κύρια δόση επιδόματος θέρμανσης 2027</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="325" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="230" lengthAdjust="spacingAndGlyphs">29/04/2027</text>
+<text x="330" y="478" font-size="32" font-weight="800" fill="#111111" textLength="220" lengthAdjust="spacingAndGlyphs">Καταχώριση</text>
+<text x="325" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="230" lengthAdjust="spacingAndGlyphs">έκδοση έως 15/04/27</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="725" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="230" lengthAdjust="spacingAndGlyphs">30/07/2027</text>
+<text x="720" y="478" font-size="32" font-weight="800" fill="#111111" textLength="240" lengthAdjust="spacingAndGlyphs">Συμπληρωματ.</text>
+<text x="720" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="240" lengthAdjust="spacingAndGlyphs">αέριο, τηλ/νση, ρεύμα</text>
+<text x="425" y="600" font-size="30" font-weight="700" fill="#111111" textLength="430" lengthAdjust="spacingAndGlyphs">πηγή: creta24.gr, 26/12/2026</text>
+</svg>
