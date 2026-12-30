@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Έκτακτη ενίσχυση καυσίμων στην αλιεία</title>
+<desc id="d">2,66 εκατ. ευρώ σε 2.432 δικαιούχους</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="555" y="60" width="170" height="50" rx="25" fill="#5727A3"/><text x="583" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="114" lengthAdjust="spacingAndGlyphs">ΚΑΥΣΙΜΑ</text>
+<text x="345" y="245" font-size="120" font-weight="700" fill="#5727A3" textLength="590" lengthAdjust="spacingAndGlyphs">2,66 εκ. €</text>
+<text x="325" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="630" lengthAdjust="spacingAndGlyphs">έκτακτη ενίσχυση καυσίμων στην αλιεία</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="360" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="160" lengthAdjust="spacingAndGlyphs">2.432</text>
+<text x="295" y="478" font-size="32" font-weight="800" fill="#111111" textLength="290" lengthAdjust="spacingAndGlyphs">Δικαιούχοι ΑΑΔΕ</text>
+<text x="290" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="300" lengthAdjust="spacingAndGlyphs">αλιείς &amp; υδατοκαλλιέργειες</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="740" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="200" lengthAdjust="spacingAndGlyphs">0,24–0,32 €</text>
+<text x="705" y="478" font-size="32" font-weight="800" fill="#111111" textLength="270" lengthAdjust="spacingAndGlyphs">Ανά λίτρο καυσίμου</text>
+<text x="695" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="290" lengthAdjust="spacingAndGlyphs">Απρίλιος–Ιούνιος 2026</text>
+<text x="405" y="600" font-size="30" font-weight="700" fill="#111111" textLength="470" lengthAdjust="spacingAndGlyphs">πηγή: Business Daily, 30/12/2026</text>
+</svg>
