@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Χονδρική ρεύματος Πρωτοχρονιάς: 72,55 €/MWh (-51%)</title>
+<desc id="d">Αγορά Επόμενης Ημέρας 1/1/2027 με 61,9% ΑΠΕ</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="560" y="60" width="160" height="50" rx="25" fill="#5727A3"/><text x="598" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="84" lengthAdjust="spacingAndGlyphs">ΡΕΥΜΑ</text>
+<text x="390" y="245" font-size="126" font-weight="700" fill="#5727A3" textLength="500" lengthAdjust="spacingAndGlyphs">72,55 €</text>
+<text x="320" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="640" lengthAdjust="spacingAndGlyphs">ανά MWh στην Αγορά Επόμενης Ημέρας 1/1/2027</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="385" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="110" lengthAdjust="spacingAndGlyphs">-51%</text>
+<text x="295" y="478" font-size="32" font-weight="800" fill="#111111" textLength="290" lengthAdjust="spacingAndGlyphs">Ημερήσια μεταβολή</text>
+<text x="305" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="270" lengthAdjust="spacingAndGlyphs">11,01 – 201,83 €/MWh</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="775" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="130" lengthAdjust="spacingAndGlyphs">61,9%</text>
+<text x="695" y="478" font-size="32" font-weight="800" fill="#111111" textLength="290" lengthAdjust="spacingAndGlyphs">Συμμετοχή ΑΠΕ</text>
+<text x="705" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="270" lengthAdjust="spacingAndGlyphs">ζήτηση 307,21 GWh</text>
+<text x="380" y="600" font-size="30" font-weight="700" fill="#111111" textLength="520" lengthAdjust="spacingAndGlyphs">πηγή: worldenergynews.gr, 31/12/2026</text>
+</svg>
