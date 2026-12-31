@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Ξεπέρασαν τα 1.000 MW οι μπαταρίες αποθήκευσης στην Ελλάδα</title>
+<desc id="d">Οδικός χάρτης για 3,3 GW το 2028 και 7 GW έως το 2030</desc>
+<rect width="1280" height="720" fill="#F4EEFC"/>
+<circle cx="1180" cy="90" r="270" fill="#D6C5F0" opacity="0.55"/>
+<circle cx="80" cy="690" r="210" fill="#D6C5F0" opacity="0.45"/>
+<rect x="560" y="60" width="160" height="50" rx="25" fill="#5727A3"/><text x="598" y="94" font-size="23" font-weight="700" fill="#FFFFFF" textLength="84" lengthAdjust="spacingAndGlyphs">ΡΕΥΜΑ</text>
+<text x="345" y="245" font-size="122" font-weight="700" fill="#5727A3" textLength="590" lengthAdjust="spacingAndGlyphs">&gt;1.000 MW</text>
+<text x="325" y="305" font-size="30" font-weight="400" fill="#4A4A46" textLength="630" lengthAdjust="spacingAndGlyphs">εγκατεστημένες μπαταρίες αποθήκευσης το 2026</text>
+<rect x="250" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="365" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="150" lengthAdjust="spacingAndGlyphs">3,3 GW</text>
+<text x="295" y="478" font-size="32" font-weight="800" fill="#111111" textLength="290" lengthAdjust="spacingAndGlyphs">Στόχος έως 2028</text>
+<text x="300" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="280" lengthAdjust="spacingAndGlyphs">2,3 GW ήδη με όρους</text>
+<rect x="650" y="350" width="380" height="190" rx="24" fill="#FFFFFF" stroke="#D6C5F0" stroke-width="3"/>
+<text x="775" y="425" font-size="44" font-weight="800" fill="#5727A3" textLength="130" lengthAdjust="spacingAndGlyphs">7 GW</text>
+<text x="695" y="478" font-size="32" font-weight="800" fill="#111111" textLength="290" lengthAdjust="spacingAndGlyphs">Στόχος έως 2030</text>
+<text x="705" y="520" font-size="24" font-weight="400" fill="#4A4A46" textLength="270" lengthAdjust="spacingAndGlyphs">≥5 GW νέοι όροι το 2027</text>
+<text x="380" y="600" font-size="30" font-weight="700" fill="#111111" textLength="520" lengthAdjust="spacingAndGlyphs">πηγή: ΑΠΕ-ΜΠΕ (amna.gr), 31/12/2026</text>
+</svg>
